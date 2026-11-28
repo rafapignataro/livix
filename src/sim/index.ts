@@ -1,0 +1,168 @@
+export { PRNG, hashSeed } from './core/prng';
+export {
+  WorldClock,
+  TICKS_PER_SECOND,
+  TICKS_PER_HOUR,
+  HOURS_PER_DAY,
+  TICKS_PER_DAY,
+  DAYS_PER_SEASON,
+  type Season,
+  type DayPhase,
+} from './core/clock';
+export {
+  EventBus,
+  formatPhaseLabel,
+  formatSeasonLabel,
+  type SimEvent,
+  type SimEventType,
+} from './core/events';
+export {
+  pushHistoryPoint,
+  MAX_HISTORY_POINTS,
+  type HistoryPoint,
+} from './core/history';
+export {
+  WorldGrid,
+  WEAR_STEP,
+  WEAR_TRAIL_THRESHOLD,
+} from './world/grid';
+export {
+  generateWorld,
+  DEFAULT_WORLD_WIDTH,
+  DEFAULT_WORLD_HEIGHT,
+} from './world/generator';
+export { findPath, type PathfindingOptions } from './world/pathfinding';
+export type {
+  TerrainType,
+  ResourceType,
+  TileResource,
+  Tile,
+  TileCoord,
+  WorldConfig,
+} from './world/types';
+export {
+  DecisionScheduler,
+  DEFAULT_SCHEDULER_CONFIG,
+  type SchedulerConfig,
+} from './ai/scheduler';
+export {
+  urgencyCurve,
+  distanceModifier,
+  traitWeight,
+  selectActionCandidate,
+  type ScoredCandidate,
+} from './ai/utility';
+export {
+  recordMemory,
+  rememberLocation,
+  getMemoryWeightMultiplier,
+  computeNpcMood,
+  formatMoodLabel,
+  formatWeightEffectLabel,
+  type MemoryKind,
+  type MemoryWeightGroup,
+  type MemoryWeightEffect,
+  type NpcMemory,
+  type KnownLocation,
+} from './entities/memory';
+export {
+  createSettlement,
+  cloneSettlement,
+  generateSettlementName,
+  type Settlement,
+} from './entities/settlement';
+export {
+  cloneNpc,
+  ageDaysToDisplayYears,
+  stageForAgeDays,
+  getDominantProfession,
+  getSkillLevel,
+  skillAffinityMultiplier,
+  computeWorkSpeedFactor,
+  formatProfessionLabel,
+  formatSkillLabel,
+  formatAgeStageLabel,
+  formatDeathCauseLabel,
+  formatTraitLabel,
+  formatActivityLabel,
+  SKILL_KEYS,
+  BABY_MAX_DAYS,
+  CHILD_MAX_DAYS,
+  ADULT_MAX_DAYS,
+  type Npc,
+  type SkillKey,
+  type NpcSkills,
+  type ProfessionKind,
+  type AgeStage,
+  type Facing,
+  type DeathCause,
+  type NpcActivity,
+  type ActionKind,
+  type NpcNeeds,
+  type NpcTraits,
+  type NpcAppearance,
+  type NpcInventory,
+  type DecisionBreakdown,
+  type ActiveTask,
+} from './entities/npc';
+export {
+  RelationshipGraph,
+  COUPLE_AFFINITY_THRESHOLD,
+  REKINDLE_EX_AFFINITY_THRESHOLD,
+  SEPARATION_AFFINITY_THRESHOLD,
+  canFormCouple,
+  areSiblings,
+  isDirectLineage,
+  type SerializedRelationships,
+} from './entities/relationships';
+export {
+  createAnimal,
+  cloneAnimal,
+  spawnInitialFauna,
+  findHabitatTile,
+  formatSpeciesLabel,
+  SPECIES_SPECS,
+  ALL_SPECIES,
+  type Animal,
+  type AnimalSpecies,
+  type AnimalCategory,
+  type AnimalState,
+  type SpeciesSpec,
+} from './entities/animal';
+export {
+  createCampfire,
+  createStockpile,
+  createHut,
+  upgradeHutToHouse,
+  createFarm,
+  createWorkshop,
+  createPen,
+  createGrave,
+  isStructureLit,
+  isDwelling,
+  cloneStructure,
+  CAMPFIRE_WOOD_COST,
+  CAMPFIRE_MAX_FUEL,
+  CAMPFIRE_WARMTH_RADIUS,
+  STOCKPILE_WOOD_COST,
+  HUT_WOOD_COST,
+  HUT_MAX_RESIDENTS,
+  HOUSE_UPGRADE_WOOD_COST,
+  HOUSE_MAX_RESIDENTS,
+  FARM_WOOD_COST,
+  WORKSHOP_WOOD_COST,
+  PEN_WOOD_COST,
+  PEN_MAX_ANIMALS,
+  PEN_MAX_PRODUCE,
+  type Structure,
+  type StructureKind,
+} from './entities/structure';
+export {
+  Simulation,
+  SIMULATION_SAVE_VERSION,
+  type WorldStats,
+  type SettlementSummary,
+  type FamilyMemberRef,
+  type NpcFamilySummary,
+  type SerializedSimulation,
+} from './simulation';
